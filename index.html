@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo Livre</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="barbearia-img.jpg" width="400" class="me-2 rounded-circle">
+                Estilo Livre
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="bg-dark text-light text-center p-5">
+    <div class="container">
+        <h1>Seu estilo começa aqui</h1>
+        <p>Os melhores cortes e barba da cidade</p>
+        <button class="btn btn-warning">Agendar horário</button>
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="p-5 text-center">
+    <div class="container">
+        <h2>Sobre Nós</h2>
+        <p>Somos uma barbearia moderna focada em estilo, qualidade e atendimento diferenciado.</p>
+    </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="bg-dark text-light p-5 text-center">
+    <div class="container">
+        <h2>Serviços</h2>
+
+        <div class="row mt-4">
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Corte</h5>
+                    <p>Cortes modernos e clássicos</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Barba</h5>
+                    <p>Barba na navalha com acabamento perfeito</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Hidratação</h5>
+                    <p>Tratamento completo para cabelo</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos" class="p-5 text-center">
+    <div class="container">
+        <h2>Depoimentos</h2>
+
+        <div id="carouselExample" class="carousel slide mt-4">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <p>"Melhor barbearia da cidade!"</p>
+                </div>
+
+                <div class="carousel-item">
+                    <p>"Atendimento excelente!"</p>
+                </div>
+
+                <div class="carousel-item">
+                    <p>"Sempre saio satisfeito!"</p>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="bg-light p-5">
+    <div class="container">
+        <h2 class="text-center">Contato</h2>
+
+        <form class="mt-4">
+            <input type="text" class="form-control mb-3" placeholder="Nome">
+            <input type="email" class="form-control mb-3" placeholder="Email">
+            <textarea class="form-control mb-3" placeholder="Mensagem"></textarea>
+            <button class="btn btn-dark">Enviar</button>
+        </form>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
